@@ -1,0 +1,18 @@
+# modelos
+*.pth
+
+# datasets
+*.csv
+
+# imágenes
+*.png
+
+# python
+__pycache__/
+*.pyc
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+
+# logs
+*.log

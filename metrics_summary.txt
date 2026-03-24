@@ -1,0 +1,13 @@
+Experiment: tacc_acc_augm_cov_optadam_lr1e-04_wd1e-04_ent0_ortho5p0_ciou5p0
+Model path: /scratch/11131/lguachap/tacc_acc_augm_cov/output/tacc_acc_augm_cov_optadam_lr1e-04_wd1e-04_ent0_ortho5p0_ciou5p0/model_best.pth
+
+=== FROC / CPM ===
+CPM (min_fp=0.125): 0.5051
+  FROC fig: /scratch/11131/lguachap/tacc_acc_augm_cov/output/tacc_acc_augm_cov_optadam_lr1e-04_wd1e-04_ent0_ortho5p0_ciou5p0/FROC_minFP0_125.png
+CPM (min_fp=4): 0.7495
+  FROC fig: /scratch/11131/lguachap/tacc_acc_augm_cov/output/tacc_acc_augm_cov_optadam_lr1e-04_wd1e-04_ent0_ortho5p0_ciou5p0/FROC_minFP4.png
+
+=== mAP ===
+mAP: 0.5323
+
+Figures:

@@ -1,0 +1,15 @@
+Experiment: ReducoFalsosPositivos
+Model path: /home/santiago/objectDetection/best_graphExperiment/model_best.pth
+FPR Model used: Yes (DenseNet121)
+
+=== FROC / CPM ===
+CPM (min_fp=0.125): 0.4862
+CPM (min_fp=4): 0.7515
+
+=== mAP ===
+mAP: 0.5202
+
+Figures:
+ - FROC (min_fp=0.125): /lung/organized_data/graphs/results/ReducoFalsosPositivos/FROC_minFP0_125_FPR.png
+ - FROC (min_fp=4): /lung/organized_data/graphs/results/ReducoFalsosPositivos/FROC_minFP4_FPR.png
+ - PR curve:            /lung/organized_data/graphs/results/ReducoFalsosPositivos/PR_curve_FPR.png
